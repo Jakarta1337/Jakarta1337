@@ -1,17 +1,80 @@
 <h1 align="center">Hi 👋, I'm Jakarta1337</h1>
-<h3 align="center">A passionate frontend Engineer</h3>
+<h3 align="center">Frontend engineer and pentester, based in Morocco 🇲🇦</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=test&label=Profile%20views&color=0e75b6&style=flat" alt="test" /> </p>
-Pentester
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jakarta1337&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-*   🌍  I'm based in Morocco 🇲🇦
+I build web apps, and I also do penetration testing. That means I look at a feature from two sides: how it should work, and how someone could abuse it.
 
-### Skills 
-<p align="left"> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-                    
+### What I build
 
-### Badges
+- Next.js and React apps in TypeScript, styled with Tailwind CSS
+- Multilingual interfaces, including right-to-left Arabic
+- Codebases organized with Clean Architecture and Atomic Design
+- Unit tests in Vitest and end-to-end tests in Playwright
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jakarta1337&show_icons=true&locale=en&layout=compact" alt="jakarta1337" /></p>
+### What I break
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jakarta1337&show_icons=true&locale=en" alt="jakarta1337" /></p>
+- Web applications, through penetration testing
+- CTFs and challenges I play on TryHackMe, Hack The Box and other platforms, mostly web, forensics and OSINT
+
+### Stack
+
+**Frontend**<br />
+<img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript" alt="JavaScript" />
+<img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-21262d?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Vue.js-21262d?style=flat-square&logo=vuedotjs" alt="Vue.js" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-21262d?style=flat-square&logo=tailwindcss" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Sass-21262d?style=flat-square&logo=sass" alt="Sass" />
+<img src="https://img.shields.io/badge/Bootstrap-21262d?style=flat-square&logo=bootstrap&logoColor=a98eda" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/HTML-21262d?style=flat-square&logo=html5" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-21262d?style=flat-square&logo=css" alt="CSS" />
+<img src="https://img.shields.io/badge/Figma-21262d?style=flat-square&logo=figma" alt="Figma" />
+
+**Mobile**<br />
+<img src="https://img.shields.io/badge/React%20Native-21262d?style=flat-square&logo=react" alt="React Native" />
+<img src="https://img.shields.io/badge/Flutter-21262d?style=flat-square&logo=flutter&logoColor=54c5f8" alt="Flutter" />
+
+**Backend and data**<br />
+<img src="https://img.shields.io/badge/Appwrite-21262d?style=flat-square&logo=appwrite" alt="Appwrite" />
+<img src="https://img.shields.io/badge/Firebase-21262d?style=flat-square&logo=firebase&logoColor=ffca28" alt="Firebase" />
+<img src="https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase" alt="Supabase" />
+<img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-21262d?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/MongoDB-21262d?style=flat-square&logo=mongodb" alt="MongoDB" />
+<img src="https://img.shields.io/badge/SQLite-21262d?style=flat-square&logo=sqlite" alt="SQLite" />
+
+**Testing and delivery**<br />
+<img src="https://img.shields.io/badge/Vitest-21262d?style=flat-square&logo=vitest" alt="Vitest" />
+<img src="https://img.shields.io/badge/Playwright-21262d?style=flat-square" alt="Playwright" />
+<img src="https://img.shields.io/badge/Postman-21262d?style=flat-square&logo=postman" alt="Postman" />
+<img src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git" alt="Git" />
+<img src="https://img.shields.io/badge/Cloudflare-21262d?style=flat-square&logo=cloudflare" alt="Cloudflare" />
+
+**Security**<br />
+<img src="https://img.shields.io/badge/Burp%20Suite-21262d?style=flat-square&logo=burpsuite" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Wireshark-21262d?style=flat-square&logo=wireshark" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Kali%20Linux-21262d?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+
+**Systems and hardware**<br />
+<img src="https://img.shields.io/badge/C-21262d?style=flat-square&logo=c" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-21262d?style=flat-square&logo=cplusplus" alt="C++" />
+<img src="https://img.shields.io/badge/Bash-21262d?style=flat-square&logo=gnubash" alt="Bash" />
+<img src="https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux" alt="Linux" />
+<img src="https://img.shields.io/badge/Arduino-21262d?style=flat-square&logo=arduino" alt="Arduino" />
+
+### GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jakarta1337&show_icons=true&hide_rank=true&hide_border=true&disable_animations=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+    <img src="https://github-readme-stats.vercel.app/api?username=jakarta1337&show_icons=true&hide_rank=true&hide_border=true&disable_animations=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=1f2328" alt="Jakarta1337's GitHub stats" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=jakarta1337&layout=compact&hide_border=true&disable_animations=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jakarta1337&layout=compact&hide_border=true&disable_animations=true&bg_color=00000000&title_color=0969da&text_color=1f2328" alt="Jakarta1337's most used languages" height="165" />
+  </picture>
+</p>
